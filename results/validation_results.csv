@@ -1,0 +1,5 @@
+model,cv_macro_f1,cv_sd,best_params
+Decision tree,0.6287001077916325,0.01732293147623197,"{'model__class_weight': 'balanced', 'model__max_depth': None, 'model__min_samples_leaf': 20}"
+Logistic regression,0.6267290827372176,0.015153717852373114,"{'model__C': 1, 'model__class_weight': 'balanced'}"
+Random forest,0.6243476663965316,0.013096071256738633,"{'model__class_weight': 'balanced', 'model__max_depth': None, 'model__min_samples_leaf': 10}"
+Majority baseline,0.22201273668881658,0.00018733422779423448,{}

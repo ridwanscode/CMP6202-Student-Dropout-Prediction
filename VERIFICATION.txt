@@ -1,0 +1,9 @@
+Notebook execution and verification — 3 December 2026
+Executed in a local Python environment; not an independent student execution. See README.md for attribution.
+All 9 code cells executed without errors (optional official-source verification switch remained False).
+All 7 generated CSV outputs match the original saved CSVs within rtol=1e-9 and atol=1e-10. The 4,424-row model CSV exactly matches expansion of the 141 supplied grouped counts.
+The class totals are Graduate 2209, Dropout 1421, Enrolled 794. The published counts agree with Realinho et al. (2022), https://doi.org/10.3390/data7110146.
+Official-source verification (3 December 2026): The original UCI CSV at https://archive.ics.uci.edu/static/public/697/data.csv was retrieved through a web extraction service after direct DNS access failed. Its text contained 4,424 records with 37 fields each. The five features were recalculated using the notebook definitions. All 141 grouped feature/target counts matched grouped_student_data.csv and the grouped expansion of student_model_data.csv exactly (zero mismatches). The source-derived grouped counts are saved as uci_source_group_counts.csv; SHA-256: 9b1436180426e45686cddc2a3794e010babda0a35a57cf5e83108b2f84510356. This verifies the reduced data multiset, not the original row order or omitted predictors. The raw CSV was not saved as a byte-identical download. The optional notebook verification switch was not run; the source comparison was performed separately (see README.md for attribution).
+The four numerical tables in the latest Word report were inspected and their rounded results agree with the regenerated tables.
+Decision Tree was selected by mean five-fold CV macro F1 (0.628700), not by test metrics. Test accuracy 0.625989, macro F1 0.606025, dropout recall 0.619718.
+Environment: Python 3.13.5, numpy 2.3.5, pandas 2.2.3, scikit-learn 1.8.0, matplotlib 3.10.8.
