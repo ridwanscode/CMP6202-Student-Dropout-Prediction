@@ -146,7 +146,3 @@ importance.to_csv(OUT/'permutation_importance.csv',index=False)
 plt.barh(importance.feature,importance.mean_macro_f1_decrease,xerr=importance.sd,color='#387e99'); plt.axvline(0,color='black',lw=.8)
 plt.xlabel('Mean macro-F1 decrease');plt.title('Held-out permutation importance');save('06_feature_importance.png')
 print('Saved figures and tables to',OUT)
-# %% [markdown]
-# 6. Reflection prompts: explain macro-F1, leakage, errors for enrolled vs dropout,
-# limitations of grouped reconstruction, and changes you personally implemented.
-# Use independent verification and genuine personal learning evidence in the report.
