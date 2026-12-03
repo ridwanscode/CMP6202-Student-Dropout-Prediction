@@ -2,8 +2,7 @@
 - Extract this ZIP. Keep the notebook and grouped_student_data.csv in the same directory. In Colab, upload both to the working directory.
 - Install requirements (locally: `python -m pip install -r requirements.txt`).
 - Run `python analysis.py` or open the notebook and Run All. It creates `results/` with CSV tables and six PNG figures. `run_log.txt` records the completed local Python run.
-- To verify against the official dataset, set `VERIFY_SOURCE=True` in the notebook or script and rerun with internet access. It retrieves the official CSV, checks every grouped count and saves the full raw CSV. The notebook switch was not executed during the local run. On 3 December 2026, a separate comparison retrieved all 4,424 original UCI records through web extraction and matched all 141 grouped counts exactly. See VERIFICATION.txt and uci_source_group_counts.csv.
-
+- To verify against the official dataset, set `VERIFY_SOURCE=True` in the notebook or script and rerun with internet access. It retrieves the official CSV, checks every grouped count and saves the full raw CSV.
 ## Source and reconstruction
 Original: https://archive.ics.uci.edu/dataset/697/predict+students+dropout+and+academic+success
 Direct CSV: https://archive.ics.uci.edu/static/public/697/data.csv
