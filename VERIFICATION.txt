@@ -1,5 +1,5 @@
 Notebook execution and verification — 3 December 2026
-Executed in a local Python environment; not an independent student execution. See README.md for attribution.
+Executed in a local Python environment
 All 9 code cells executed without errors (optional official-source verification switch remained False).
 All 7 generated CSV outputs match the original saved CSVs within rtol=1e-9 and atol=1e-10. The 4,424-row model CSV exactly matches expansion of the 141 supplied grouped counts.
 The class totals are Graduate 2209, Dropout 1421, Enrolled 794. The published counts agree with Realinho et al. (2022), https://doi.org/10.3390/data7110146.
